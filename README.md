@@ -24,7 +24,7 @@ Careful bugs, reported the right way, fixed upstream. That is the part of the wo
 - **[CLA-Library](https://github.com/Mohamed2007Sarhan/CLA-Library)** and **[CLA](https://github.com/Mohamed2007Sarhan/CLA)** — a Python implementation and a draft book for Clean Layer Architecture: behaviour lives in the model backend instead of being hardcoded in the app.
 - **[VulnIntel](https://github.com/Mohamed2007Sarhan/VulnIntel)** — defensive vulnerability intelligence: pulls CVEs from NVD and GitHub Advisories, checks public exploit sources, and drafts Sigma and YARA rules.
 - **[chimera-hanybot](https://github.com/Mohamed2007Sarhan/chimera-hanybot)** — a Docker-ready honeypot that watches for intruders and keeps them occupied.
-- **[kaevex](https://github.com/Mohamed2007Sarhan/kaevex)** — the firewall of the future. Details stay under wraps for now. Next up is **Outh**: fine-grained permission boundaries between AI and everything else, so you decide exactly what it can reach.
+- **kaevex** (private for now) — the firewall of the future. Details stay under wraps. Next up is **Outh**: fine-grained permission boundaries between AI and everything else, so you decide exactly what it can reach.
 
 ## Currently
 
