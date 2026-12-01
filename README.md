@@ -1,95 +1,35 @@
-# Hi there, I'm Mohamed Sarhan! 👋
+# Mohamed Sarhan
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000¢er=true&vCenter=true&width=900&height=80&lines=Software+Architect+%26+Red+Team+Operator;Building+Custom+Security+Tools;Embedded+Systems+Expert+(RPi);Speed+%26+Precision+in+Code!"/>
-</h1>
+Security research and software engineering. I read source, look for bugs in software people actually run, report them upstream, and build the tooling I need along the way.
 
----
+Most of my public work is Python and C, with Go and TypeScript when a project needs a backend or a UI.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500"/>
-</p>
+## Upstream security work
 
-## 💡 About Me
+**[ProFTPD](https://github.com/proftpd/proftpd)**
 
-```bash
-> whoami
-> Mohamed Sarhan - Software Architect | Red Team Operator | Python Expert | Embedded Systems Engineer
-```
+- Discovered and responsibly reported an authentication bypass caused by backend error mishandling: [issue #2497](https://github.com/proftpd/proftpd/issues/2497), fixed and backported.
+- Found further `<Limit>` policy edge cases in `mod_copy`, credited in [commit aab3f55](https://github.com/proftpd/proftpd/commit/aab3f559e1e19e786e3897f8812835af222667a7).
 
-* 👨‍💻 **10+ years** of coding experience (Since 2015).
-* 🏫 Software Engineer (R&D) at **Horus University**.
-* 🧠 Specialist in **Custom Exploit Development** & **System Hardening**.
-* 🛡️ I don't just run tools; **I build them**.
-* ⚡ Typing speed monster, fast & precise.
-* 💬 Fluent in **English, Arabic, German**.
+Two reports in an upstream tree used by a lot of servers. That's the part of my work I care most about.
 
----
+## Selected projects
 
-## 💼 Skills & Technologies
+- **[Marge-LLM](https://github.com/Mohamed2007Sarhan/Marge-LLM)** — merges language models using 9 merge methods (linear, SLERP, TIES, DARE and others), with automatic method selection, model comparison and a chat interface for the result.
+- **[NeuroScalpel](https://github.com/Mohamed2007Sarhan/NeuroScalpel)** — real-time edits to LLM weights through PyTorch hooks, aimed at hallucinations and catastrophic forgetting.
+- **[CLA-Library](https://github.com/Mohamed2007Sarhan/CLA-Library)** and **[CLA](https://github.com/Mohamed2007Sarhan/CLA)** — a Python implementation and a draft book for Clean Layer Architecture, a way of structuring AI systems so behaviour lives in the model backend instead of hardcoded in the app.
+- **[VulnIntel](https://github.com/Mohamed2007Sarhan/VulnIntel)** — defensive vulnerability intelligence: pulls CVEs from NVD and GitHub Advisories, checks public exploit sources, and drafts Sigma and YARA detection rules.
+- **[chimera-hanybot](https://github.com/Mohamed2007Sarhan/chimera-hanybot)** — a Docker-ready honeypot that watches for intruders and engages them.
+- **[kaevex](https://github.com/Mohamed2007Sarhan/kaevex)** — an experimental native Win32/C security console for Windows. Its README says plainly what is implemented and what is not; read that before judging it.
 
-### 💻 Core & Offensive Engineering:
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali](https://img.shields.io/badge/-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## Currently
 
-### 🛠️ Full Stack Architecture:
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+LLM internals (weight editing, model merging) and vulnerability research.
 
----
+## Languages and tools
 
-## 🛡️ Cybersecurity Passion
+Python · C · C++ · Go · TypeScript · Linux · Docker
 
-<p>
-  <img src="https://media.giphy.com/media/jdPMeyv9rn0hZHh8n9/giphy.gif" width="300" align="right" />
-</p>
+## Elsewhere
 
-```bash
-# 🔍 Recon & Pentesting
-nmap -sV -T4 target.com
-sqlmap -u "[https://target.com/vuln?id=1](https://target.com/vuln?id=1)" --risk=3 --batch
-hydra -L users.txt -P passwords.txt ssh://target.com
-```
-
-```bash
-# 🧱 Hardening & Defense
-ufw enable && ufw default deny incoming
-fail2ban-client status
-chkrootkit && rkhunter --check
-```
-
----
-
-
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohamed2007Sarhan&theme=tokyonight&hide_border=true" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=Mohamed2007Sarhan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://mohamed-sarhan-2007.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-sarhan-a18530383)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prof7mohamedsarhan@gmail.com)
-
----
-
-<p align="center"><b>“Understand the core to secure it.”</b> 🌌</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mohamed2007Sarhan&color=blueviolet" />
-</p>
-    
+[LinkedIn](https://www.linkedin.com/in/mohamed-sarhan-a18530383) · [Portfolio](https://mohamed-sarhan-2007.netlify.app/) · [Email](mailto:prof7mohamedsarhan@gmail.com)
