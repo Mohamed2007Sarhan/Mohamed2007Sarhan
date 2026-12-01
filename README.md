@@ -2,11 +2,15 @@
 
 # Mohamed Sarhan
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=3B82F6&vCenter=true&width=560&lines=Security+research;LLM+internals;Bugs+reported+upstream)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=3B82F6&vCenter=true&width=560&lines=Software+engineer;AI+and+LLM+internals;Blockchain;Security+research)](https://git.io/typing-svg)
 
-Security research and software. I read source, look for bugs in software people actually run, report them upstream, and build the tools I need along the way.
+**Software engineer** working across AI and LLM internals, blockchain and security research. I build backends, tooling and AI systems, read source for bugs in software people actually run, report them upstream, and write about how to architect AI.
 
-Python and C, mostly. Go and TypeScript when a project needs a backend or a UI.
+Python and C, mostly. Go and TypeScript when a project needs a backend or a UI. I speak Arabic, English and German.
+
+## Book
+
+**[Clean Layer Architecture: A Modular Approach to Artificial Intelligence Systems](https://github.com/Mohamed2007Sarhan/CLA)** (2026, 13 chapters). Currently under review at Mansoura University, Egypt. Not yet published. Reference implementation: [CLA-Library](https://github.com/Mohamed2007Sarhan/CLA-Library).
 
 ## Upstream security work
 
@@ -24,11 +28,12 @@ Careful bugs, reported the right way, fixed upstream. That is the part of the wo
 - **[CLA-Library](https://github.com/Mohamed2007Sarhan/CLA-Library)** and **[CLA](https://github.com/Mohamed2007Sarhan/CLA)** — a Python implementation and a draft book for Clean Layer Architecture: behaviour lives in the model backend instead of being hardcoded in the app.
 - **[VulnIntel](https://github.com/Mohamed2007Sarhan/VulnIntel)** — defensive vulnerability intelligence: pulls CVEs from NVD and GitHub Advisories, checks public exploit sources, and drafts Sigma and YARA rules.
 - **[chimera-hanybot](https://github.com/Mohamed2007Sarhan/chimera-hanybot)** — a Docker-ready honeypot that watches for intruders and keeps them occupied.
+- **[RBF](https://github.com/Mohamed2007Sarhan/RBF)** — blockchain: a Bitcoin Testnet visualizer for Replace-By-Fee, mempool ancestry and double-spend dynamics. Related: [RBF-GUI](https://github.com/Mohamed2007Sarhan/RBF-GUI), [RBF-Files](https://github.com/Mohamed2007Sarhan/RBF-Files).
 - **kaevex** (private for now) — the firewall of the future. Details stay under wraps. Next up is **Outh**: fine-grained permission boundaries between AI and everything else, so you decide exactly what it can reach.
 
 ## Currently
 
-LLM internals (weight editing, model merging) and vulnerability research.
+LLM internals (weight editing, model merging), Bitcoin transaction mechanics and vulnerability research.
 
 ## Languages and tools
 
