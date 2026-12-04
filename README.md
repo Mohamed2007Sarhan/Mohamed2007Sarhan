@@ -29,6 +29,7 @@ Careful bugs, reported the right way, fixed upstream. That is the part of the wo
 - **[VulnIntel](https://github.com/Mohamed2007Sarhan/VulnIntel)** — defensive vulnerability intelligence: pulls CVEs from NVD and GitHub Advisories, checks public exploit sources, and drafts Sigma and YARA rules.
 - **[chimera-hanybot](https://github.com/Mohamed2007Sarhan/chimera-hanybot)** — a Docker-ready honeypot that watches for intruders and keeps them occupied.
 - **[RBF](https://github.com/Mohamed2007Sarhan/RBF)** — blockchain: a Bitcoin Testnet visualizer for Replace-By-Fee, mempool ancestry and double-spend dynamics. Related: [RBF-GUI](https://github.com/Mohamed2007Sarhan/RBF-GUI), [RBF-Files](https://github.com/Mohamed2007Sarhan/RBF-Files).
+- **[lockswap](https://github.com/Mohamed2007Sarhan/lockswap)** — change the lock on encrypted data without losing the data: staged, resumable migration from legacy RSA/OpenSSL to hybrid post-quantum (X25519 + ML-KEM-768), in Go.
 - **kaevex** (private for now) — the firewall of the future. Details stay under wraps. Next up is **Outh**: fine-grained permission boundaries between AI and everything else, so you decide exactly what it can reach.
 
 ## Currently
@@ -41,4 +42,4 @@ Python · C · C++ · Go · TypeScript · Linux · Docker
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-sarhan-a18530383) · [Portfolio](https://mohamed-sarhan-2007.netlify.app/) · [Email](mailto:prof7mohamedsarhan@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mohamed-sarhan-a18530383) · [Portfolio](https://mohamed-sarhan-2007.netlify.app/) · [X](https://x.com/MohamedSarh8) · [Email](mailto:prof7mohamedsarhan@gmail.com)
