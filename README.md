@@ -42,4 +42,4 @@ Python · C · C++ · Go · TypeScript · Linux · Docker
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-sarhan-a18530383) · [Portfolio](https://mohamed-sarhan-2007.netlify.app/) · [X](https://x.com/MohamedSarh8) · [Email](mailto:prof7mohamedsarhan@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mohamed-sarhan-a18530383) · [Portfolio](https://mohamed-sarhan-2007.vercel.app/) · [X](https://x.com/MohamedSarh8) · [Email](mailto:prof7mohamedsarhan@gmail.com)
