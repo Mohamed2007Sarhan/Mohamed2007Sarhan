@@ -12,14 +12,9 @@ Python and C, mostly. Go and TypeScript when a project needs a backend or a UI. 
 
 **[Clean Layer Architecture: A Modular Approach to Artificial Intelligence Systems](https://github.com/Mohamed2007Sarhan/CLA)** (2026, 13 chapters). Currently under review at Mansoura University, Egypt. Not yet published. Reference implementation: [CLA-Library](https://github.com/Mohamed2007Sarhan/CLA-Library).
 
-## Upstream security work
+## Research
 
-**ProFTPD** — two reports in a server tree a lot of the internet depends on.
-
-- Found and responsibly reported an authentication bypass caused by backend error mishandling: [issue #2497](https://github.com/proftpd/proftpd/issues/2497), fixed and backported.
-- Found further `<Limit>` policy edge cases in `mod_copy`, credited in [commit aab3f55](https://github.com/proftpd/proftpd/commit/aab3f559e1e19e786e3897f8812835af222667a7).
-
-Careful bugs, reported the right way, fixed upstream. That is the part of the work I care most about.
+Security research across AI and LLM internals, blockchain and vulnerability analysis. Upstream reports include two for ProFTPD: an authentication bypass caused by backend error mishandling ([issue #2497](https://github.com/proftpd/proftpd/issues/2497), fixed and backported) and `<Limit>` policy edge cases in `mod_copy`, credited in [commit aab3f55](https://github.com/proftpd/proftpd/commit/aab3f559e1e19e786e3897f8812835af222667a7).
 
 ## Selected projects
 
